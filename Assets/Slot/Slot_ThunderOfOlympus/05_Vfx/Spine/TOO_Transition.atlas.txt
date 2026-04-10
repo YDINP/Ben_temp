@@ -1,0 +1,207 @@
+TOO_Transition.png
+size:1953,1857
+filter:Linear,Linear
+pma:true
+scale:0.7
+ArmBack
+bounds:1426,127,169,133
+rotate:90
+ArmFront
+bounds:491,1197,175,197
+offsets:0,0,179,216
+rotate:90
+B_Belt
+bounds:1883,470,153,57
+offsets:1,0,155,59
+rotate:90
+B_Belt2
+bounds:1270,8,69,182
+rotate:90
+B_ClothBottom
+bounds:1395,944,243,278
+offsets:0,0,243,279
+B_ClothTop
+bounds:996,1216,197,326
+rotate:90
+B_Eyebrows
+bounds:283,354,78,41
+B_HairBack1
+bounds:1788,1338,181,157
+rotate:90
+B_HairBack2
+bounds:1695,1208,85,167
+offsets:0,1,85,168
+B_HairFront
+bounds:1646,975,111,225
+offsets:0,0,123,225
+B_HairTop
+bounds:8,800,378,389
+B_Mustache1
+bounds:878,1402,85,133
+B_Mustache2
+bounds:1567,100,110,144
+offsets:0,0,139,144
+B_Mustache3
+bounds:629,17,108,45
+rotate:90
+Belt
+bounds:1883,309,153,57
+offsets:1,0,155,59
+rotate:90
+Belt2
+bounds:1460,8,69,182
+rotate:90
+Body
+bounds:283,133,199,405
+offsets:3,2,202,407
+rotate:90
+BoxBlack
+bounds:1385,1546,11,11
+ClothBottom
+bounds:1147,571,243,278
+offsets:0,0,243,279
+ClothTop
+bounds:1051,882,197,326
+Crown
+bounds:707,787,135,60
+offsets:1,3,137,64
+Eyebrows
+bounds:700,342,78,41
+HairBack1
+bounds:1788,1149,181,157
+rotate:90
+HairBack2
+bounds:1803,120,85,167
+offsets:0,1,85,168
+HairFront
+bounds:878,8,111,225
+offsets:0,0,123,225
+rotate:90
+HairTop
+bounds:8,403,378,389
+HandBack
+bounds:1052,383,70,100
+offsets:0,1,71,102
+HandFront
+bounds:696,1199,173,292
+rotate:90
+Head
+bounds:1111,8,111,151
+offsets:0,1,116,153
+rotate:90
+Light33
+bounds:1765,962,179,179
+Light333
+bounds:1052,170,179,179
+LightRing_008C
+bounds:1239,170,179,179
+Mustache1
+bounds:1803,27,85,133
+rotate:90
+Mustache2
+bounds:1685,85,110,144
+offsets:0,0,139,144
+Mustache3
+bounds:1896,193,108,45
+rotate:90
+Transition/ThunderOfZeus_AllThunder001
+bounds:1147,357,282,206
+offsets:220,116,518,322
+Transition/ThunderOfZeus_AllThunder002
+bounds:1398,639,297,207
+offsets:194,115,518,322
+rotate:90
+Transition/ThunderOfZeus_AllThunder003
+bounds:8,8,387,267
+offsets:108,55,518,322
+rotate:90
+Transition/ThunderOfZeus_AllThunder004
+bounds:995,1565,483,284
+offsets:12,38,518,322
+Transition/ThunderOfZeus_AllThunder005
+bounds:497,1543,490,306
+offsets:0,16,518,322
+Transition/ThunderOfZeus_AllThunder006
+bounds:8,1527,481,322
+offsets:0,0,518,322
+Transition/ThunderOfZeus_AllThunder007
+bounds:8,1197,475,322
+offsets:0,0,518,322
+Transition/ThunderOfZeus_AllThunder008
+bounds:1486,1527,441,322
+offsets:0,0,518,322
+Transition/ThunderOfZeus_AllThunder009
+bounds:394,767,422,305
+offsets:5,17,518,322
+rotate:90
+Transition/ThunderOfZeus_AllThunder010
+bounds:394,340,419,298
+offsets:10,24,518,322
+rotate:90
+Transition/glow
+bounds:707,855,336,336
+zeus Thunder/zeus Thunder_HandThunderColor000
+bounds:1256,857,131,351
+offsets:15,6,190,392
+zeus Thunder/zeus Thunder_HandThunderColor001
+bounds:1008,491,131,356
+offsets:15,6,190,392
+zeus Thunder/zeus Thunder_HandThunderColor002
+bounds:1613,591,120,345
+offsets:36,6,190,392
+zeus Thunder/zeus Thunder_HandThunderColor003
+bounds:1437,304,131,327
+offsets:38,6,190,392
+zeus Thunder/zeus Thunder_HandThunderColor004
+bounds:1385,1383,136,362
+offsets:39,6,190,392
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor005
+bounds:995,1421,136,382
+offsets:39,6,190,392
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor006
+bounds:497,1380,155,373
+offsets:21,6,190,392
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor007
+bounds:700,391,154,368
+offsets:22,6,190,392
+zeus Thunder/zeus Thunder_HandThunderColor008
+bounds:862,488,138,359
+offsets:30,6,190,392
+zeus Thunder/zeus Thunder_HandThunderColor009
+bounds:1330,1230,145,357
+offsets:24,6,190,392
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore000
+bounds:878,170,82,310
+offsets:39,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore001
+bounds:788,66,82,317
+offsets:39,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore002
+bounds:968,171,76,309
+offsets:59,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore003
+bounds:696,8,84,288
+offsets:61,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore004
+bounds:1788,295,87,328
+offsets:63,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore005
+bounds:1692,237,88,346
+offsets:63,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore006
+bounds:283,17,108,338
+offsets:43,28,190,392
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore007
+bounds:1576,252,108,331
+offsets:43,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore008
+bounds:1849,631,90,323
+offsets:52,28,190,392
+zeus Thunder/zeus Thunder_HandThunderCore009
+bounds:1741,637,100,317
+offsets:47,28,190,392

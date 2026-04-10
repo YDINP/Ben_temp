@@ -1,0 +1,113 @@
+html,
+body {
+	height: 100%;
+	padding: 0;
+	margin: 0;
+	overflow: hidden; /* 스크롤바 제거 */
+}
+#unity-container {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+#unity-container.unity-desktop {
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+}
+#unity-container.unity-mobile {
+	position: fixed;
+	width: 100%;
+	height: 100%;
+}
+
+#unity-canvas {
+	background: #000000;
+	width: 100%; /* 패딩을 제거하고 전체 너비를 100%로 설정 */
+	height: 100%; /* 패딩을 제거하고 전체 높이를 100%로 설정 */
+	display: block;
+	padding: 0; /* 패딩 없음 */
+	box-sizing: border-box; /* 패딩과 테두리를 포함하도록 설정 */
+}
+.unity-mobile #unity-canvas {
+	width: 100%;
+	height: 100%;
+}
+#unity-loading-bar {
+	position: absolute;
+	width: 418px;
+	height: 30px;
+	transform: translate(-50%, -50%);
+	/* border: 4px solid black; */
+	border-radius: 10px;
+	box-sizing: border-box;
+	overflow: hidden;
+}
+#unity-progress-bar-empty {
+	width: 100%;
+	height: 100%;
+	background: url("download_bar_bg.png") no-repeat center;
+	background-size: cover; /* 또는 contain, 원하는 스타일에 따라 선택 */
+	padding: 3px; /* 원하는 패딩 값 설정 */
+	box-sizing: border-box; /* 패딩과 테두리가 포함되도록 설정 */
+	border-radius: 10px;
+}
+#unity-progress-bar-full {
+	width: 0%;
+	height: 100%;
+	background: url("download_bar_simple.png") no-repeat center;
+	background-size: cover; /* 또는 contain, 원하는 스타일에 따라 선택 */
+	border-radius: 10px;
+}
+#unity-logo {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+}
+#logo {
+	transform: translate(-50%, -200%);
+	width: 320px;
+	height: 51px;
+	background: url("logo_img.png") no-repeat center;
+	background-size: cover;
+	z-index: 2;
+	position: absolute; /* 절대 포지셔닝 */
+	object-fit: contain;
+}
+#unity-footer {
+	position: relative;
+}
+.unity-mobile #unity-footer {
+	display: none;
+}
+#unity-logo-title-footer {
+	float: left;
+	width: 102px;
+	height: 38px;
+	background: url("unity-logo-title-footer.png") no-repeat center;
+}
+#unity-build-title {
+	float: right;
+	margin-right: 10px;
+	line-height: 38px;
+	font-family: arial;
+	font-size: 18px;
+}
+#unity-fullscreen-button {
+	cursor: pointer;
+	float: right;
+	width: 38px;
+	height: 38px;
+	background: url("fullscreen-button.png") no-repeat center;
+}
+#unity-warning {
+	position: absolute;
+	left: 50%;
+	top: 5%;
+	transform: translate(-50%);
+	background: white;
+	padding: 10px;
+	display: none;
+}

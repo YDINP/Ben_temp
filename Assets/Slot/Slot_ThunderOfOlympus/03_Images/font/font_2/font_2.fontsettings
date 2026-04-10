@@ -1,0 +1,255 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!128 &12800000
+Font:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: font_2
+  serializedVersion: 5
+  m_LineSpacing: 1
+  m_DefaultMaterial: {fileID: 2100000, guid: 2280a464e10802d46a7913ad1a83361c, type: 2}
+  m_FontSize: 1
+  m_Texture: {fileID: 0}
+  m_AsciiStartOffset: 0
+  m_Tracking: 1
+  m_CharacterSpacing: 0
+  m_CharacterPadding: 1
+  m_ConvertCase: 0
+  m_CharacterRects:
+  - serializedVersion: 2
+    index: 48
+    uv:
+      serializedVersion: 2
+      x: 0.0037593986
+      y: 0.16455697
+      width: 0.06265664
+      height: 0.79746836
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31.5
+      width: 50
+      height: -63
+    advance: 50
+    flipped: 0
+  - serializedVersion: 2
+    index: 49
+    uv:
+      serializedVersion: 2
+      x: 0.0802005
+      y: 0.16455697
+      width: 0.05263158
+      height: 0.8101266
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 32
+      width: 42
+      height: -64
+    advance: 42
+    flipped: 0
+  - serializedVersion: 2
+    index: 50
+    uv:
+      serializedVersion: 2
+      x: 0.1453634
+      y: 0.16455697
+      width: 0.06390978
+      height: 0.8101266
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 32
+      width: 51
+      height: -64
+    advance: 51
+    flipped: 0
+  - serializedVersion: 2
+    index: 51
+    uv:
+      serializedVersion: 2
+      x: 0.21804512
+      y: 0.15189873
+      width: 0.06140351
+      height: 0.8227848
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 32.5
+      width: 49
+      height: -65
+    advance: 49
+    flipped: 0
+  - serializedVersion: 2
+    index: 52
+    uv:
+      serializedVersion: 2
+      x: 0.28696743
+      y: 0.16455697
+      width: 0.067669176
+      height: 0.79746836
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31.5
+      width: 54
+      height: -63
+    advance: 54
+    flipped: 0
+  - serializedVersion: 2
+    index: 53
+    uv:
+      serializedVersion: 2
+      x: 0.36215538
+      y: 0.16455697
+      width: 0.060150377
+      height: 0.79746836
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31.5
+      width: 48
+      height: -63
+    advance: 48
+    flipped: 0
+  - serializedVersion: 2
+    index: 54
+    uv:
+      serializedVersion: 2
+      x: 0.43233082
+      y: 0.16455697
+      width: 0.06140351
+      height: 0.8101266
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 32
+      width: 49
+      height: -64
+    advance: 49
+    flipped: 0
+  - serializedVersion: 2
+    index: 55
+    uv:
+      serializedVersion: 2
+      x: 0.50250626
+      y: 0.16455697
+      width: 0.06390978
+      height: 0.79746836
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 31.5
+      width: 51
+      height: -63
+    advance: 51
+    flipped: 0
+  - serializedVersion: 2
+    index: 56
+    uv:
+      serializedVersion: 2
+      x: 0.5726817
+      y: 0.15189873
+      width: 0.06641604
+      height: 0.8101266
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 32
+      width: 53
+      height: -64
+    advance: 53
+    flipped: 0
+  - serializedVersion: 2
+    index: 57
+    uv:
+      serializedVersion: 2
+      x: 0.6466165
+      y: 0.15189873
+      width: 0.06140351
+      height: 0.8101266
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 32
+      width: 49
+      height: -64
+    advance: 49
+    flipped: 0
+  - serializedVersion: 2
+    index: 44
+    uv:
+      serializedVersion: 2
+      x: 0.73558897
+      y: 0
+      width: 0.027568921
+      height: 0.39240506
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: -10
+      width: 22
+      height: -31
+    advance: 22
+    flipped: 0
+  - serializedVersion: 2
+    index: 46
+    uv:
+      serializedVersion: 2
+      x: 0.80701756
+      y: 0.11392405
+      width: 0.027568921
+      height: 0.278481
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: -10
+      width: 22
+      height: -22
+    advance: 22
+    flipped: 0
+  - serializedVersion: 2
+    index: 43
+    uv:
+      serializedVersion: 2
+      x: 0.86466163
+      y: 0.29113925
+      width: 0.055137843
+      height: 0.556962
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 22
+      width: 44
+      height: -44
+    advance: 44
+    flipped: 0
+  - serializedVersion: 2
+    index: 120
+    uv:
+      serializedVersion: 2
+      x: 0.9273183
+      y: 0.16455697
+      width: 0.0726817
+      height: 0.5949367
+    vert:
+      serializedVersion: 2
+      x: 0
+      y: 23.5
+      width: 58
+      height: -47
+    advance: 58
+    flipped: 0
+  m_KerningValues: []
+  m_PixelScale: 0.1
+  m_FontData: 
+  m_Ascent: 0
+  m_Descent: 0
+  m_DefaultStyle: 0
+  m_FontNames: []
+  m_FallbackFonts: []
+  m_FontRenderingMode: 0
+  m_UseLegacyBoundsCalculation: 0
+  m_ShouldRoundAdvanceValue: 1

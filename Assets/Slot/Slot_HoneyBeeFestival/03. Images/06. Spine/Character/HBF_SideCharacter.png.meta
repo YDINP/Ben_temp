@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: b6137e15fb0ef4149b6f928fc546e86e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4007016974071761805
+    second: HBF_SideCharacter_0
+  - first:
+      213: 2380556977457752340
+    second: HBF_SideCharacter_1
+  - first:
+      213: -8134911609545643603
+    second: HBF_SideCharacter_2
+  - first:
+      213: 395748292264150798
+    second: HBF_SideCharacter_3
+  - first:
+      213: -1589522846013669673
+    second: HBF_SideCharacter_4
+  - first:
+      213: -1791495530047408875
+    second: HBF_SideCharacter_5
+  - first:
+      213: -2625188375003478598
+    second: HBF_SideCharacter_6
+  - first:
+      213: -6199467934105736489
+    second: HBF_SideCharacter_7
+  - first:
+      213: -1524999010437761287
+    second: HBF_SideCharacter_8
+  - first:
+      213: -8611046821345201827
+    second: HBF_SideCharacter_9
+  - first:
+      213: -2463315370521207176
+    second: HBF_SideCharacter_10
+  - first:
+      213: 456224588738602775
+    second: HBF_SideCharacter_11
+  - first:
+      213: 3676726305701050817
+    second: HBF_SideCharacter_12
+  - first:
+      213: -7863601594571478328
+    second: HBF_SideCharacter_13
+  - first:
+      213: -528640049206861467
+    second: HBF_SideCharacter_14
+  - first:
+      213: -1371698761913127048
+    second: HBF_SideCharacter_15
+  - first:
+      213: 1411386972502585304
+    second: HBF_SideCharacter_16
+  - first:
+      213: 666719727835170044
+    second: HBF_SideCharacter_17
+  - first:
+      213: 2565517997587298039
+    second: HBF_SideCharacter_18
+  - first:
+      213: 4052734382713615921
+    second: HBF_SideCharacter_19
+  - first:
+      213: -7120669726992459657
+    second: HBF_SideCharacter_20
+  - first:
+      213: 5338174627213340099
+    second: HBF_SideCharacter_21
+  - first:
+      213: -1503238389138972288
+    second: HBF_SideCharacter_22
+  - first:
+      213: 5114555295090402880
+    second: HBF_SideCharacter_23
+  - first:
+      213: 1778772498359957589
+    second: HBF_SideCharacter_24
+  - first:
+      213: -8874239682263011350
+    second: HBF_SideCharacter_25
+  - first:
+      213: 2149545858083716652
+    second: HBF_SideCharacter_26
+  - first:
+      213: 6973510957274311584
+    second: HBF_SideCharacter_27
+  - first:
+      213: 285670590196609879
+    second: HBF_SideCharacter_28
+  - first:
+      213: -888660006569894675
+    second: HBF_SideCharacter_29
+  - first:
+      213: -6653905651580750147
+    second: HBF_SideCharacter_30
+  - first:
+      213: 5550358637853424345
+    second: HBF_SideCharacter_31
+  - first:
+      213: 7922547572805612170
+    second: HBF_SideCharacter_32
+  - first:
+      213: 2146766023546113023
+    second: HBF_SideCharacter_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Win64
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HBF_SideCharacter_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 29
+        width: 259
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b028435b8cb9730800000000000000
+      internalID: 4007016974071761805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_1
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 303
+        width: 224
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41962f055ff690120800000000000000
+      internalID: 2380556977457752340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_2
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 419
+        width: 67
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9a4d1edfcfa1f80800000000000000
+      internalID: -8134911609545643603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_3
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 362
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e074fdc99fafd7500800000000000000
+      internalID: 395748292264150798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_4
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 343
+        width: 84
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7debcf8a461e0f9e0800000000000000
+      internalID: -1589522846013669673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_5
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 276
+        width: 108
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515f2d2ae445327e0800000000000000
+      internalID: -1791495530047408875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_6
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 341
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5ce6fe415719bd0800000000000000
+      internalID: -2625188375003478598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_7
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 303
+        width: 55
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dae33792c017f9a0800000000000000
+      internalID: -6199467934105736489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_8
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 290
+        width: 104
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6f804da7d16dae0800000000000000
+      internalID: -1524999010437761287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_9
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 291
+        width: 71
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51767d0a8a6f7880800000000000000
+      internalID: -8611046821345201827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_10
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 292
+        width: 69
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ed252c8bb80ddd0800000000000000
+      internalID: -2463315370521207176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_11
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 291
+        width: 64
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7172095a8d5d45600800000000000000
+      internalID: 456224588738602775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_12
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 291
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c935ab481b560330800000000000000
+      internalID: 3676726305701050817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_13
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 291
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca2f5c4300eed290800000000000000
+      internalID: -7863601594571478328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_14
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 290
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561eaf41da4e9a8f0800000000000000
+      internalID: -528640049206861467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_15
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 286
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f235d5e3fb6fce0800000000000000
+      internalID: -1371698761913127048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_16
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 244
+        width: 114
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df61a049f0469310800000000000000
+      internalID: 1411386972502585304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_17
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 255
+        width: 111
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf44c5e5f0aa04900800000000000000
+      internalID: 666719727835170044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_18
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 277
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6ff0fa60d8a9320800000000000000
+      internalID: 2565517997587298039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_19
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 277
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13638a2e2743e3830800000000000000
+      internalID: 4052734382713615921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_20
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 277
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7789cb73c9c4e2d90800000000000000
+      internalID: -7120669726992459657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_21
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 28
+        width: 254
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cded046a81051a40800000000000000
+      internalID: 5338174627213340099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_22
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 28
+        width: 258
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08124aa46ac632be0800000000000000
+      internalID: -1503238389138972288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_23
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 28
+        width: 258
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046e4fb51fc8af640800000000000000
+      internalID: 5114555295090402880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_24
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 28
+        width: 254
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558baf4b9287fa810800000000000000
+      internalID: 1778772498359957589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_25
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 29
+        width: 249
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefa907d60e58d480800000000000000
+      internalID: -8874239682263011350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_26
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 87
+        width: 153
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2efd73b198b4dd10800000000000000
+      internalID: 2149545858083716652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_27
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 87
+        width: 103
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab21a5b443e6c060800000000000000
+      internalID: 6973510957274311584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_28
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 152
+        width: 121
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753f17363e7e6f300800000000000000
+      internalID: 285670590196609879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_29
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 153
+        width: 83
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec1e4eae68daa3f0800000000000000
+      internalID: -888660006569894675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_30
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 28
+        width: 121
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6b094501498a3a0800000000000000
+      internalID: -6653905651580750147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_31
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 98
+        width: 61
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da364926c5d60d40800000000000000
+      internalID: 5550358637853424345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_32
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 28
+        width: 287
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a823631ca0b82fd60800000000000000
+      internalID: 7922547572805612170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HBF_SideCharacter_33
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 28
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb08590358dacd10800000000000000
+      internalID: 2146766023546113023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HBF_SideCharacter_0: 4007016974071761805
+      HBF_SideCharacter_1: 2380556977457752340
+      HBF_SideCharacter_10: -2463315370521207176
+      HBF_SideCharacter_11: 456224588738602775
+      HBF_SideCharacter_12: 3676726305701050817
+      HBF_SideCharacter_13: -7863601594571478328
+      HBF_SideCharacter_14: -528640049206861467
+      HBF_SideCharacter_15: -1371698761913127048
+      HBF_SideCharacter_16: 1411386972502585304
+      HBF_SideCharacter_17: 666719727835170044
+      HBF_SideCharacter_18: 2565517997587298039
+      HBF_SideCharacter_19: 4052734382713615921
+      HBF_SideCharacter_2: -8134911609545643603
+      HBF_SideCharacter_20: -7120669726992459657
+      HBF_SideCharacter_21: 5338174627213340099
+      HBF_SideCharacter_22: -1503238389138972288
+      HBF_SideCharacter_23: 5114555295090402880
+      HBF_SideCharacter_24: 1778772498359957589
+      HBF_SideCharacter_25: -8874239682263011350
+      HBF_SideCharacter_26: 2149545858083716652
+      HBF_SideCharacter_27: 6973510957274311584
+      HBF_SideCharacter_28: 285670590196609879
+      HBF_SideCharacter_29: -888660006569894675
+      HBF_SideCharacter_3: 395748292264150798
+      HBF_SideCharacter_30: -6653905651580750147
+      HBF_SideCharacter_31: 5550358637853424345
+      HBF_SideCharacter_32: 7922547572805612170
+      HBF_SideCharacter_33: 2146766023546113023
+      HBF_SideCharacter_4: -1589522846013669673
+      HBF_SideCharacter_5: -1791495530047408875
+      HBF_SideCharacter_6: -2625188375003478598
+      HBF_SideCharacter_7: -6199467934105736489
+      HBF_SideCharacter_8: -1524999010437761287
+      HBF_SideCharacter_9: -8611046821345201827
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: resource_honeybeefestival
+  assetBundleVariant: 

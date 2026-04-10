@@ -1,0 +1,226 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Popup
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Standalone
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 12
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: WebGL
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 7e6c7c495b89fd046a8547b641917d14, type: 3}
+    bindAsDefault: 0
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 83bab030be474fa458bd8b6ed89d0e6e: 21300000
+    - b0d42b509dc96ea4ebb564b825f95ba3: 21300000
+    - dbed7e90f200a154781eb050469e2e07: 21300000
+    - ac8890c0c6d94c645bd1ed5f3483008e: 21300000
+    - 0074acc070f2f164d8c19fce1adb2336: 21300000
+    - 9f3d0ad03ec27a840ad05ec31587b871: 21300000
+    - beb645e088fdf184aa1a0f5582db45d1: 21300000
+    - 36c302f0fed2f1244a1f7b5242d4701d: 21300000
+    - 81f9da11c67b2d44dae05681f31c3cfc: 21300000
+    - 27849221d623893418b351f860435936: 21300000
+    - 6e829f41436f06e4185bbe53ed9e5832: 21300000
+    - 4360b5b1b43adc34e99bac0b51fe8355: 21300000
+    - f5ce05344a91b164ab1974f395ee7e9c: 21300000
+    - 6cae13d41a5a2db4bbafc88deb6602dc: 21300000
+    - 32246e158a538e84a99e66a7c4184df8: 21300000
+    - 48cf1455d8d80ba499a9cb6b0342f721: 21300000
+    - 3f0464a5c2049134593c42ceea7fc78d: 21300000
+    - 959a29c562d7aeb4caab27843576b763: 21300000
+    - 19d349267e9be704fab8614a5d86cd15: 21300000
+    - 00a3ce562a01f3949a3ec004a9e33219: 21300000
+    - a31933d67ffc9dd46b51652d2c067494: 21300000
+    - 4a6b1447f82b55e488775c93d3e2071d: 21300000
+    - 4388bca7ca5ec6049a33c75240d70b8d: 21300000
+    - 854a5de75df67794ab1f56d1ed49badc: 21300000
+    - 617da3083c656f2459bbcef6a81d082d: 21300000
+    - 15ee321839538fa4cbc93cd6a7d62f44: 21300000
+    - 132e4188cf19bac448889a840bd8051f: 21300000
+    - 4d758488fcced3a42a623e31877188bb: 21300000
+    - a6c41359667c23b48bdc2e1abd1e52c8: 21300000
+    - 17cc8ecaab541bb4fab057e24753053d: 21300000
+    - 572662da5b91f7a438f980ea6f4a5576: 21300000
+    - 7d51a45b0cd0c244da769bab4be4c9ba: 21300000
+    - bf0ddd7be1ce6d24d882a639952758fe: 21300000
+    - e6bda7fbb46870447b4efde09ac58091: 21300000
+    - fc09b57c3c7ec0243b510618b9a83f43: 21300000
+    - 2feec5cc81fce9a41b6ec558a0cc07f8: 21300000
+    - d411fb0d56cc55144853bebb3bc66afd: 21300000
+    - 1169cdcdcce9b9c4d9b8abb351e48b3f: 21300000
+    - c5a1f23eea9aabe4687d97fcd045a4f2: 21300000
+    - d03d4f7e828e07b45a48185d0cf52e0b: 21300000
+    - d7746afe11a66294cbb4772c0f0cba8a: 21300000
+    - 5c3b7a7fb92ea3747b7fc491f3f0bda8: 21300000
+    - ff05e8ffe02ccd04093a3828e5e28a04: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 83bab030be474fa458bd8b6ed89d0e6e, type: 3}
+  - {fileID: 21300000, guid: b0d42b509dc96ea4ebb564b825f95ba3, type: 3}
+  - {fileID: 21300000, guid: dbed7e90f200a154781eb050469e2e07, type: 3}
+  - {fileID: 21300000, guid: ac8890c0c6d94c645bd1ed5f3483008e, type: 3}
+  - {fileID: 21300000, guid: 0074acc070f2f164d8c19fce1adb2336, type: 3}
+  - {fileID: 21300000, guid: 9f3d0ad03ec27a840ad05ec31587b871, type: 3}
+  - {fileID: 21300000, guid: beb645e088fdf184aa1a0f5582db45d1, type: 3}
+  - {fileID: 21300000, guid: 36c302f0fed2f1244a1f7b5242d4701d, type: 3}
+  - {fileID: 21300000, guid: 81f9da11c67b2d44dae05681f31c3cfc, type: 3}
+  - {fileID: 21300000, guid: 27849221d623893418b351f860435936, type: 3}
+  - {fileID: 21300000, guid: 6e829f41436f06e4185bbe53ed9e5832, type: 3}
+  - {fileID: 21300000, guid: 4360b5b1b43adc34e99bac0b51fe8355, type: 3}
+  - {fileID: 21300000, guid: f5ce05344a91b164ab1974f395ee7e9c, type: 3}
+  - {fileID: 21300000, guid: 6cae13d41a5a2db4bbafc88deb6602dc, type: 3}
+  - {fileID: 21300000, guid: 32246e158a538e84a99e66a7c4184df8, type: 3}
+  - {fileID: 21300000, guid: 48cf1455d8d80ba499a9cb6b0342f721, type: 3}
+  - {fileID: 21300000, guid: 3f0464a5c2049134593c42ceea7fc78d, type: 3}
+  - {fileID: 21300000, guid: 959a29c562d7aeb4caab27843576b763, type: 3}
+  - {fileID: 21300000, guid: 19d349267e9be704fab8614a5d86cd15, type: 3}
+  - {fileID: 21300000, guid: 00a3ce562a01f3949a3ec004a9e33219, type: 3}
+  - {fileID: 21300000, guid: a31933d67ffc9dd46b51652d2c067494, type: 3}
+  - {fileID: 21300000, guid: 4a6b1447f82b55e488775c93d3e2071d, type: 3}
+  - {fileID: 21300000, guid: 4388bca7ca5ec6049a33c75240d70b8d, type: 3}
+  - {fileID: 21300000, guid: 854a5de75df67794ab1f56d1ed49badc, type: 3}
+  - {fileID: 21300000, guid: 617da3083c656f2459bbcef6a81d082d, type: 3}
+  - {fileID: 21300000, guid: 15ee321839538fa4cbc93cd6a7d62f44, type: 3}
+  - {fileID: 21300000, guid: 132e4188cf19bac448889a840bd8051f, type: 3}
+  - {fileID: 21300000, guid: 4d758488fcced3a42a623e31877188bb, type: 3}
+  - {fileID: 21300000, guid: a6c41359667c23b48bdc2e1abd1e52c8, type: 3}
+  - {fileID: 21300000, guid: 17cc8ecaab541bb4fab057e24753053d, type: 3}
+  - {fileID: 21300000, guid: 572662da5b91f7a438f980ea6f4a5576, type: 3}
+  - {fileID: 21300000, guid: 7d51a45b0cd0c244da769bab4be4c9ba, type: 3}
+  - {fileID: 21300000, guid: bf0ddd7be1ce6d24d882a639952758fe, type: 3}
+  - {fileID: 21300000, guid: e6bda7fbb46870447b4efde09ac58091, type: 3}
+  - {fileID: 21300000, guid: fc09b57c3c7ec0243b510618b9a83f43, type: 3}
+  - {fileID: 21300000, guid: 2feec5cc81fce9a41b6ec558a0cc07f8, type: 3}
+  - {fileID: 21300000, guid: d411fb0d56cc55144853bebb3bc66afd, type: 3}
+  - {fileID: 21300000, guid: 1169cdcdcce9b9c4d9b8abb351e48b3f, type: 3}
+  - {fileID: 21300000, guid: c5a1f23eea9aabe4687d97fcd045a4f2, type: 3}
+  - {fileID: 21300000, guid: d03d4f7e828e07b45a48185d0cf52e0b, type: 3}
+  - {fileID: 21300000, guid: d7746afe11a66294cbb4772c0f0cba8a, type: 3}
+  - {fileID: 21300000, guid: 5c3b7a7fb92ea3747b7fc491f3f0bda8, type: 3}
+  - {fileID: 21300000, guid: ff05e8ffe02ccd04093a3828e5e28a04, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - HBF_Transition_014
+  - HBF_Transition_018
+  - text_Congrate
+  - HBF_Transition_017
+  - HBF_Transition_015
+  - HBF_Transition_029
+  - HBF_Transition_006
+  - HBF_Transition_028
+  - Light2
+  - Text_YouWin
+  - HBF_Transition_007
+  - popup_Btn_yes
+  - LightRing_003
+  - HBF_Transition_011
+  - HBF_Transition_010
+  - HBF_Transition_003
+  - HBF_Transition_005
+  - HBF_Transition_009
+  - Text_touch
+  - Popup_Deco
+  - HBF_Transition_025
+  - HBF_Transition_024
+  - LightRing_002
+  - HBF_Transition_012
+  - HBF_Transition_026
+  - popup_Btn_no
+  - Text_FreeSpin
+  - HBF_Transition_008
+  - HBF_Transition_027
+  - HBF_Transition_016
+  - popup_panel
+  - HBF_Transition_022
+  - HBF_Transition_000
+  - HBF_Transition_013
+  - number_banner
+  - HBF_Transition_001
+  - HBF_Transition_021
+  - text_Buyfreespin
+  - HBF_Transition_004
+  - HBF_Transition_002
+  - HBF_Transition_020
+  - HBF_Transition_023
+  - HBF_Transition_019
+  m_RenderDataMap: {}
+  m_Tag: Popup
+  m_IsVariant: 0

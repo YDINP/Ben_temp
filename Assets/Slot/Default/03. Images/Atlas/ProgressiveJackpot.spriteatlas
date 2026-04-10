@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ProgressiveJackpot
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: Standalone
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 12
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: WebGL
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: fcc44c8c78d1ce749a5cba949fec6f8a, type: 3}
+    bindAsDefault: 0
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - cfb3b420f991e8d419c679a2dec7cb66: -4031979800229458272
+    - 5d4cba80261f5d546b7584c54a3f90bc: -2849548703794038279
+    - 3ec0cf01ab47b5945a3d389a2881edc4: 6443434851126708623
+    - 23a6e721f57b86f4db2a31d1a94f4595: -5342844716567104439
+    - d0ca40718318c0444988fb71da328313: 3295876619666065890
+    - e697f742a9393b647bd467c3dc51ff5d: 4155678849776375510
+    - 2da9ba927f81cbb49ac118d8b4c9bb63: -7060132074776926991
+    - 2ba71dc26724d7449a6c12e7f66c6a8f: 11103266995936679
+    - 2b86e203d6ea44e4bbaeffb88fe68bb1: -5069886873525330791
+    - c04bd6732abcc4847810ab20590f6d0f: -9147964459068220931
+    - 6497031407eca684bbfc09c121695dc6: -7438394052438472003
+    - 7b1efb24536b13f4c8d3b68ea9051f83: -1124444078814683508
+    - bd8ba4643be47fe47a463a14bec0b6a5: 4679999202023389822
+    - 9018e4251b8572745989a454bcde5e4b: 6309360525689807816
+    - d8cd38354770ced4e9979966996826f4: -7201864314496624179
+    - 4d78ef7579ef46d4583271d18b2aeaf9: -2393286275605695733
+    - d4d198e58fee6e943a4b72b59671756f: -6812175048629992021
+    - d4d198e58fee6e943a4b72b59671756f: 7569452541254137240
+    - d4d198e58fee6e943a4b72b59671756f: -6579595606560317002
+    - d4d198e58fee6e943a4b72b59671756f: -1815571193920306763
+    - d4d198e58fee6e943a4b72b59671756f: 3808158713360708670
+    - d4d198e58fee6e943a4b72b59671756f: -3429803641550103868
+    - 5076c666949fe4f418b2adb143872aa1: 3300506924583107130
+    - db9fff7606cd21f41957b9d2c6cabcd3: 1975075909919140441
+    - d6ce462a83869f74e82c4351ed2104b9: 2866434260305534728
+    - 91c0cd2a3d78e594f9ee967e74cfa57e: -1149801662041119359
+    - 07c1971bf782a9c4199ad7e781d8bfa1: -2018744241605880597
+    - c79d50cbc02885143a266b426b7845b3: 5630385698564968290
+    - e9d49abc75673944bbccfcbd2306fbce: -328820099777325728
+    - ee8a703d97cfd264bacaed75b270cecf: -7009604871128912402
+    - 5fcc0ead5642d894e91a64f456fcae56: 3433123680981990673
+    - c49e272e37cc2794eb0a6046ee21742e: 3270299578077714221
+    - 193c985feb13ef942a5421326661b85f: -8294589363286889901
+    - 0641166f393ebe24780e3c93b7f00b46: -1885598243605172771
+    - 34d38dcf4181403498fafd2ca81daaa6: 5350323880319394500
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: -4031979800229458272, guid: cfb3b420f991e8d419c679a2dec7cb66, type: 3}
+  - {fileID: -2849548703794038279, guid: 5d4cba80261f5d546b7584c54a3f90bc, type: 3}
+  - {fileID: 6443434851126708623, guid: 3ec0cf01ab47b5945a3d389a2881edc4, type: 3}
+  - {fileID: -5342844716567104439, guid: 23a6e721f57b86f4db2a31d1a94f4595, type: 3}
+  - {fileID: 3295876619666065890, guid: d0ca40718318c0444988fb71da328313, type: 3}
+  - {fileID: 4155678849776375510, guid: e697f742a9393b647bd467c3dc51ff5d, type: 3}
+  - {fileID: -7060132074776926991, guid: 2da9ba927f81cbb49ac118d8b4c9bb63, type: 3}
+  - {fileID: 11103266995936679, guid: 2ba71dc26724d7449a6c12e7f66c6a8f, type: 3}
+  - {fileID: -5069886873525330791, guid: 2b86e203d6ea44e4bbaeffb88fe68bb1, type: 3}
+  - {fileID: -9147964459068220931, guid: c04bd6732abcc4847810ab20590f6d0f, type: 3}
+  - {fileID: -7438394052438472003, guid: 6497031407eca684bbfc09c121695dc6, type: 3}
+  - {fileID: -1124444078814683508, guid: 7b1efb24536b13f4c8d3b68ea9051f83, type: 3}
+  - {fileID: 4679999202023389822, guid: bd8ba4643be47fe47a463a14bec0b6a5, type: 3}
+  - {fileID: 6309360525689807816, guid: 9018e4251b8572745989a454bcde5e4b, type: 3}
+  - {fileID: -7201864314496624179, guid: d8cd38354770ced4e9979966996826f4, type: 3}
+  - {fileID: -2393286275605695733, guid: 4d78ef7579ef46d4583271d18b2aeaf9, type: 3}
+  - {fileID: -6812175048629992021, guid: d4d198e58fee6e943a4b72b59671756f, type: 3}
+  - {fileID: 7569452541254137240, guid: d4d198e58fee6e943a4b72b59671756f, type: 3}
+  - {fileID: -6579595606560317002, guid: d4d198e58fee6e943a4b72b59671756f, type: 3}
+  - {fileID: -1815571193920306763, guid: d4d198e58fee6e943a4b72b59671756f, type: 3}
+  - {fileID: 3808158713360708670, guid: d4d198e58fee6e943a4b72b59671756f, type: 3}
+  - {fileID: -3429803641550103868, guid: d4d198e58fee6e943a4b72b59671756f, type: 3}
+  - {fileID: 3300506924583107130, guid: 5076c666949fe4f418b2adb143872aa1, type: 3}
+  - {fileID: 1975075909919140441, guid: db9fff7606cd21f41957b9d2c6cabcd3, type: 3}
+  - {fileID: 2866434260305534728, guid: d6ce462a83869f74e82c4351ed2104b9, type: 3}
+  - {fileID: -1149801662041119359, guid: 91c0cd2a3d78e594f9ee967e74cfa57e, type: 3}
+  - {fileID: -2018744241605880597, guid: 07c1971bf782a9c4199ad7e781d8bfa1, type: 3}
+  - {fileID: 5630385698564968290, guid: c79d50cbc02885143a266b426b7845b3, type: 3}
+  - {fileID: -328820099777325728, guid: e9d49abc75673944bbccfcbd2306fbce, type: 3}
+  - {fileID: -7009604871128912402, guid: ee8a703d97cfd264bacaed75b270cecf, type: 3}
+  - {fileID: 3433123680981990673, guid: 5fcc0ead5642d894e91a64f456fcae56, type: 3}
+  - {fileID: 3270299578077714221, guid: c49e272e37cc2794eb0a6046ee21742e, type: 3}
+  - {fileID: -8294589363286889901, guid: 193c985feb13ef942a5421326661b85f, type: 3}
+  - {fileID: -1885598243605172771, guid: 0641166f393ebe24780e3c93b7f00b46, type: 3}
+  - {fileID: 5350323880319394500, guid: 34d38dcf4181403498fafd2ca81daaa6, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - text_jackpot_01_t4_0
+  - text_magnetShader5_n_0
+  - text_chance_t1_c_0
+  - text_chance_t2_h_0
+  - text_magnetShader1_m_0
+  - text_jackpot_01_t5_p_0
+  - text_jackpot_01_t3_c_0
+  - Light33_0
+  - Light1_0
+  - text_jackpot_02_0
+  - text_chance_t7_mark_0
+  - text_chance_0
+  - text_magnet_0
+  - text_magnetShader6_e_0
+  - text_chance_t5_c_0
+  - glowa_ball_grey_0
+  - Effect_bg_5
+  - Effect_bg_4
+  - Effect_bg_3
+  - Effect_bg_2
+  - Effect_bg_1
+  - Effect_bg_0
+  - Light3_0
+  - jackpot_chance_bg_0
+  - text_chance_t4_n_0
+  - text_magnetShader4_g_0
+  - text_jackpot_01_t7_o_0
+  - text_magnetShader2_a_0
+  - text_jackpot_01_t1_j_0
+  - text_jackpot_01_0
+  - text_chance_t3_a_0
+  - text_jackpot_01_t2_a_0
+  - text_chance_t6_e_0
+  - text_jackpot_01_t6_o_0
+  - text_magnetShader7_t_0
+  m_RenderDataMap: {}
+  m_Tag: ProgressiveJackpot
+  m_IsVariant: 0

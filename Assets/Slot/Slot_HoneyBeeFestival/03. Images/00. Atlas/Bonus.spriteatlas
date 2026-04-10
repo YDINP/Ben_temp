@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Bonus
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Standalone
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 12
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: WebGL
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 1c8c9f8e8ca55ef4687871ef3ce4673f, type: 3}
+    bindAsDefault: 0
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 2ccd3f1200520ca4c8a7a95a6d640860: 21300000
+    - 9b189342067fdf6438d51519a59d4358: 21300000
+    - 34cafa74a15b03d499a0a0141128dc54: 21300000
+    - b8fcb0b56f0a63a4ea1b166432aac40e: 21300000
+    - 3a3744e5d0a2e944c8f39d00452f6924: 21300000
+    - 215c1fa6640144d48a3cd60c7efd4fdf: 21300000
+    - a08d1bc8153449c4d9eea0a56dc72041: 21300000
+    - 6aa5a3a920965984db7334b90a2a3bd5: 21300000
+    - d01edda9912bf9f418336769cd4026ac: 21300000
+    - 8cd8f91b964828a429e0c0a336349866: 21300000
+    - b93e85abbaeae514db202fc25ebbb12e: 21300000
+    - 8421eeeb763f4104d8e4b588232bfbc0: 21300000
+    - daecdd4ccdd6cc0439d7cc3e40401fe3: 21300000
+    - 92ca2a8c9741c4c43bd697f59a3e93eb: 21300000
+    - fcc654ad92f3b0b4aae35bf5fb4fc3b6: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 2ccd3f1200520ca4c8a7a95a6d640860, type: 3}
+  - {fileID: 21300000, guid: 9b189342067fdf6438d51519a59d4358, type: 3}
+  - {fileID: 21300000, guid: 34cafa74a15b03d499a0a0141128dc54, type: 3}
+  - {fileID: 21300000, guid: b8fcb0b56f0a63a4ea1b166432aac40e, type: 3}
+  - {fileID: 21300000, guid: 3a3744e5d0a2e944c8f39d00452f6924, type: 3}
+  - {fileID: 21300000, guid: 215c1fa6640144d48a3cd60c7efd4fdf, type: 3}
+  - {fileID: 21300000, guid: a08d1bc8153449c4d9eea0a56dc72041, type: 3}
+  - {fileID: 21300000, guid: 6aa5a3a920965984db7334b90a2a3bd5, type: 3}
+  - {fileID: 21300000, guid: d01edda9912bf9f418336769cd4026ac, type: 3}
+  - {fileID: 21300000, guid: 8cd8f91b964828a429e0c0a336349866, type: 3}
+  - {fileID: 21300000, guid: b93e85abbaeae514db202fc25ebbb12e, type: 3}
+  - {fileID: 21300000, guid: 8421eeeb763f4104d8e4b588232bfbc0, type: 3}
+  - {fileID: 21300000, guid: daecdd4ccdd6cc0439d7cc3e40401fe3, type: 3}
+  - {fileID: 21300000, guid: 92ca2a8c9741c4c43bd697f59a3e93eb, type: 3}
+  - {fileID: 21300000, guid: fcc654ad92f3b0b4aae35bf5fb4fc3b6, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Bonus_beehive_Glow
+  - LightRing_007
+  - Bonus_deco2
+  - Bonus_beehive_on
+  - Bonus_Title_Deco1
+  - Bonus_number_banner
+  - Bonus_Title_Deco3
+  - B1_Particle
+  - Bonus_Title_Deco2
+  - Bonus_beehive_eff
+  - Bonus_title
+  - Bonus_deco1
+  - Bonus_Title_Deco4
+  - Bonus_beehive_off
+  - Bonus_beehive_off2
+  m_RenderDataMap: {}
+  m_Tag: Bonus
+  m_IsVariant: 0

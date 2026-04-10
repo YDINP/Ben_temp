@@ -1,0 +1,188 @@
+TOZ_BeforeFS.png
+size:2011,1785
+filter:Linear,Linear
+pma:true
+scale:0.8
+Cloak_AceLink
+bounds:570,1702,285,81
+offsets:0,1,285,82
+Cloak_Bottom_L
+bounds:801,804,288,798
+offsets:1,1,289,799
+rotate:90
+Cloak_Bottom_R
+bounds:2,514,288,836
+offsets:0,0,307,836
+rotate:90
+Cloak_Front_L
+bounds:1365,1690,159,93
+offsets:0,1,159,94
+Cloak_Front_R
+bounds:857,1696,151,87
+offsets:2,2,153,90
+Face
+bounds:2,1321,198,357
+offsets:0,0,201,363
+rotate:90
+Face_Hair_Back
+bounds:1676,1028,270,244
+offsets:0,1,270,245
+Face_hair_Ace
+bounds:398,1713,170,70
+offsets:0,3,170,74
+Face_hair_AceL
+bounds:141,1738,45,70
+offsets:0,2,46,72
+rotate:90
+Face_hair_AceR
+bounds:213,1738,45,63
+offsets:1,9,46,72
+rotate:90
+Face_mustache
+bounds:2,1739,137,44
+offsets:1,0,138,44
+ThunderOfZeus/ThunderOfZeus_AllThunder001
+bounds:2,870,387,283
+offsets:302,159,710,442
+ThunderOfZeus/ThunderOfZeus_AllThunder002
+bounds:391,837,408,284
+offsets:266,158,710,442
+ThunderOfZeus/ThunderOfZeus_AllThunder003
+bounds:1601,495,531,367
+offsets:148,75,710,442
+rotate:90
+ThunderOfZeus/ThunderOfZeus_AllThunder004
+bounds:840,413,661,389
+offsets:17,53,710,442
+ThunderOfZeus/ThunderOfZeus_AllThunder010
+bounds:638,2,574,409
+offsets:14,33,710,442
+eye_light
+bounds:278,1735,118,48
+offsets:4,1,126,52
+skirt_Front_L
+bounds:1503,36,457,506
+offsets:2,0,459,506
+rotate:90
+skirt_Front_R
+bounds:2,113,399,634
+offsets:0,1,423,644
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor000
+bounds:1530,1432,150,401
+offsets:18,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor001
+bounds:736,1291,151,407
+offsets:17,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor002
+bounds:1134,1444,138,394
+offsets:41,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor003
+bounds:361,1315,151,373
+offsets:43,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor004
+bounds:1145,1275,155,415
+offsets:45,6,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor005
+bounds:1562,1274,156,437
+offsets:45,6,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor006
+bounds:1247,1094,178,427
+offsets:24,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor007
+bounds:825,1096,177,420
+offsets:26,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor008
+bounds:2,1155,158,411
+offsets:34,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderColor009
+bounds:415,1123,166,408
+offsets:28,7,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore000
+bounds:1526,1689,94,354
+offsets:45,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore001
+bounds:2,1638,95,362
+offsets:44,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore002
+bounds:1010,1696,87,353
+offsets:68,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore003
+bounds:366,1604,96,329
+offsets:70,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore004
+bounds:697,1594,100,375
+offsets:72,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore005
+bounds:1074,1588,100,395
+offsets:73,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore006
+bounds:366,1468,124,386
+offsets:49,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore007
+bounds:754,1461,125,378
+offsets:49,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore008
+bounds:1471,1584,103,369
+offsets:60,32,218,448
+rotate:90
+zeus Thunder/zeus Thunder_HandThunderCore009
+bounds:2,1521,115,362
+offsets:54,32,218,448
+rotate:90
+
+TOZ_BeforeFS_2.png
+size:1958,1708
+filter:Linear,Linear
+pma:true
+scale:0.8
+BodyLower
+bounds:1262,653,609,694
+offsets:2,0,611,694
+rotate:90
+BodyUpper
+bounds:2,269,969,549
+ThunderOfZeus/ThunderOfZeus_AllThunder005
+bounds:583,1286,672,420
+offsets:0,22,710,442
+ThunderOfZeus/ThunderOfZeus_AllThunder006
+bounds:1257,1264,660,442
+offsets:0,0,710,442
+ThunderOfZeus/ThunderOfZeus_AllThunder007
+bounds:2,842,652,442
+offsets:0,0,710,442
+ThunderOfZeus/ThunderOfZeus_AllThunder008
+bounds:656,820,604,442
+offsets:0,0,710,442
+ThunderOfZeus/ThunderOfZeus_AllThunder009
+bounds:2,1287,579,419
+offsets:6,23,710,442
+skirt_Bottom
+bounds:973,2,891,649
+offsets:1,0,892,654
+
+TOZ_BeforeFS_3.png
+size:1540,868
+filter:Linear,Linear
+pma:true
+scale:0.8
+glow
+bounds:2,2,1536,864

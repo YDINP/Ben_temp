@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Reel
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: Standalone
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 12
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: WebGL
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 787577580451db14db580a10033aef69, type: 3}
+    - {fileID: 102900000, guid: 1f0aae5d90128ce47bb15b854e7dcce1, type: 3}
+    bindAsDefault: 0
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - aae611c0ca585c541964d81280ad6429: 2275345273761863425
+    - 01fb07712b722a54b86c9899f3fb8f29: -4220709295843401837
+    - 8bb4a2b3f5b65ad44b3392884baeeebd: -408133893875857581
+    - b9a1adc3607623343b5738c4fda7bf07: 5297622381168664460
+    - 8a50d474179bc334ebac0212db3ec3ef: 3057061925058079499
+    - 79ec9ac42aad8c045a392f23701cd3a0: 3895463093576754812
+    - 19587856b9121da4fa5c3d0d28492d5a: 6411313481991399872
+    - 75240a56fe8ca994ba77348d986d0e6f: 3848537862869646201
+    - de3d6ae6eda4b2b41a1a8af329b37493: -4006215990880767970
+    - 13216237d8d04b7419d5f5e87bdeac4f: -6692974012909873538
+    - 614d69896c8b06f47acf46908a43f51f: 2925537117780222945
+    - b1e2f57a816fe88408699825206e5886: 8497676486038200548
+    - ff445c3ba6350d248a419b67d68a5009: 8681806359123867639
+    - 9985871c98edc7e498a7e20213dfcddb: 7286986822860478903
+    - 18677a0dccdafc647bae996fac66b9ea: -3064613445447209931
+    - 9625a28ec9552ab4c97466f49d1ab895: -526878027077448910
+    - f5bbabde191c7fd408549bc33200215f: -4042433824732943232
+    - 4e7b909fd590d154fa5263a0a75122e1: 8937078158219638235
+    - 1e84699f0f2faf34fa80c6ab0e13e22a: 8178097001461640559
+    - cddf88ff89385584b9fed8cd4e870e0f: -2218927082820318879
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 2275345273761863425, guid: aae611c0ca585c541964d81280ad6429, type: 3}
+  - {fileID: -4220709295843401837, guid: 01fb07712b722a54b86c9899f3fb8f29, type: 3}
+  - {fileID: -408133893875857581, guid: 8bb4a2b3f5b65ad44b3392884baeeebd, type: 3}
+  - {fileID: 5297622381168664460, guid: b9a1adc3607623343b5738c4fda7bf07, type: 3}
+  - {fileID: 3057061925058079499, guid: 8a50d474179bc334ebac0212db3ec3ef, type: 3}
+  - {fileID: 3895463093576754812, guid: 79ec9ac42aad8c045a392f23701cd3a0, type: 3}
+  - {fileID: 6411313481991399872, guid: 19587856b9121da4fa5c3d0d28492d5a, type: 3}
+  - {fileID: 3848537862869646201, guid: 75240a56fe8ca994ba77348d986d0e6f, type: 3}
+  - {fileID: -4006215990880767970, guid: de3d6ae6eda4b2b41a1a8af329b37493, type: 3}
+  - {fileID: -6692974012909873538, guid: 13216237d8d04b7419d5f5e87bdeac4f, type: 3}
+  - {fileID: 2925537117780222945, guid: 614d69896c8b06f47acf46908a43f51f, type: 3}
+  - {fileID: 8497676486038200548, guid: b1e2f57a816fe88408699825206e5886, type: 3}
+  - {fileID: 8681806359123867639, guid: ff445c3ba6350d248a419b67d68a5009, type: 3}
+  - {fileID: 7286986822860478903, guid: 9985871c98edc7e498a7e20213dfcddb, type: 3}
+  - {fileID: -3064613445447209931, guid: 18677a0dccdafc647bae996fac66b9ea, type: 3}
+  - {fileID: -526878027077448910, guid: 9625a28ec9552ab4c97466f49d1ab895, type: 3}
+  - {fileID: -4042433824732943232, guid: f5bbabde191c7fd408549bc33200215f, type: 3}
+  - {fileID: 8937078158219638235, guid: 4e7b909fd590d154fa5263a0a75122e1, type: 3}
+  - {fileID: 8178097001461640559, guid: 1e84699f0f2faf34fa80c6ab0e13e22a, type: 3}
+  - {fileID: -2218927082820318879, guid: cddf88ff89385584b9fed8cd4e870e0f, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Ball_eff_lightblue01_0
+  - img_RoundWin_0
+  - frame_title_0
+  - frame_normal_0
+  - score_banner_light_0
+  - Ball_img_text_TotalMultiplier_0
+  - panel_Scoredisplay_0
+  - score_banner_0
+  - Ball_mg_bead_0
+  - frame_bonus_0
+  - Ball_img_bead_eff01_0
+  - Ball_eff_lightblue02_0
+  - reel_bonus_line_0
+  - Ball_img_bead_eff02_0
+  - reel_shadow_0
+  - Ball_img_beadholder_0
+  - reel_bonus_0
+  - banner_Score_0
+  - reel_normal_line_0
+  - reel_normal_0
+  m_RenderDataMap: {}
+  m_Tag: Reel
+  m_IsVariant: 0
